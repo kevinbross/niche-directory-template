@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #1a2332;
+  --font-sans: var(--font-inter);
+
+  /* ── Brand palette ─────────────────────────────────────────────────────
+   * TODO: Customize these colors for your brand.
+   * "navy" is the primary dark color, "amber" is the accent/CTA color.
+   * Replace with your brand colors (e.g., slate/blue, green/gold, etc.)
+   */
+  --color-navy: #1a2332;
+  --color-amber: #2563eb; /* Default: blue accent. Change to your brand color. */
+  --color-green: #22c55e;
+  --color-red: #ef4444;
+  --color-gray-light: #f8fafc;
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-600: #475569;
+
+  /* Visual depth extensions */
+  --color-navy-light: #243347;
+  --color-navy-dark: #0f1722;
+  --color-amber-light: #dbeafe; /* Light variant of accent */
+  --color-amber-dark: #1d4ed8; /* Dark variant of accent */
+  --color-amber-50: #eff6ff;
+  --color-gray-warm: #faf9f7;
+  --color-warm-white: #fdfcfa;
+
+  /* Text */
+  --color-text-body: #1e293b;
+  --color-text-heading: #0f172a;
+  --color-text-muted: #64748b;
+
+  /* Badge colors */
+  --color-badge-certified: #22c55e;
+  --color-badge-expired: #ef4444;
+  --color-badge-unverified: #94a3b8;
+
+  /* Design refinement tokens */
+  --font-display: var(--font-fraunces);
+  --color-warm-white: #faf8f5;
+  --color-amber-dark: #1d4ed8;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display), serif;
+}
+
+body {
+  background: var(--color-warm-white);
+  color: var(--color-foreground);
+}
+
+/* Dot-grid pattern for hero sections */
+.bg-dot-grid {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
